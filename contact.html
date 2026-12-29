@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kudlow | Contact</title>
+<link rel="shortcut icon" href="https://kudlowadvisory.com/images/icon.ico">
+<link rel="stylesheet" href="https://kudlowadvisory.com/css/footer.css">
+<link rel="stylesheet" href="https://kudlowadvisory.com/css/output.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="header.css">
+<script defer src="header.js"></script>
+<style>
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main {
+  flex: 1;
+  display: grid;
+  align-items: center;
+  background: radial-gradient(circle at top left, rgb(123 5 5 / 8%), transparent 32%), white;
+  padding: 9rem 0 5rem;
+}
+.office {
+  display: flex;
+  align-items: end;
+  min-height: 28rem;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  border-radius: 2.25rem;
+  background: linear-gradient(transparent 10%, rgb(0 0 0 / 85%)),
+              url('assets/backgrounds/1.jpg') center / cover;
+  background-color: #333;
+  color: white;
+}
+.contact-links a { color: var(--primary-color); font-weight: 600; overflow-wrap: anywhere; }
+.contact-links a:hover, .office a { text-decoration: underline; text-underline-offset: .25rem; }
+.office address { font-style: normal; }
+.office a { display: inline-block; margin-top: 1.25rem; font-weight: 600; }
+@media (max-width: 640px) {
+  main { padding: 7rem 0 3rem; }
+  .office { min-height: 21rem; }
+}
+</style>
+</head>
+<body>
+<header class="site-header"></header>
+<main>
+  <div class="w-full max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+    <section>
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#7b0505]/20 bg-white/80 text-[#7b0505] text-sm font-semibold tracking-[0.18em] uppercase mb-6">
+        <span class="w-2 h-2 rounded-full bg-[#7b0505]"></span>Contact
+      </div>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-[#7b0505] leading-[0.95] mb-6">
+        Get in touch <span class="block text-[#111]">with Kudlow</span>
+      </h1>
+      <p class="text-lg md:text-xl text-[#555] leading-relaxed mb-8">
+        Tell us about your business, the challenge you’re facing, and what you’d like to achieve.
+      </p>
+      <dl class="contact-links space-y-5 text-lg">
+        <div>
+          <dt class="font-semibold text-[#111]">Email us</dt>
+          <dd><a href="mailto:info@kudlowadvisory.com">info@kudlowadvisory.com</a></dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#111]">Call us</dt>
+          <dd><a href="tel:+260972304854">+260 972 304 854</a></dd>
+        </div>
+      </dl>
+    </section>
+    <section class="office">
+      <div>
+        <h2 class="text-3xl font-bold mb-3">Lusaka office</h2>
+        <address class="text-lg">Klapton Business Park, Stand No 10445<br>Great East Road, Lusaka, Zambia</address>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Klapton+Business+Park+Great+East+Road+Lusaka+Zambia" target="_blank" rel="noopener noreferrer">View on Google Maps ↗</a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>
+  <p>&copy; 2026 Kudlow Advisory. All rights reserved.</p>
+</footer>
+</body>
+</html>
